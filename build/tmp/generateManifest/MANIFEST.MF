@@ -1,0 +1,12 @@
+Created-By: Gradle 9.4.1
+Version: 2.4.1
+Build-JVM: 21.0.10 (Eclipse Adoptium 21.0.10+7-LTS)
+Build-OS: Mac OS X 26.2 aarch64
+Build-Plugin: IntelliJ Platform Gradle Plugin
+Build-Plugin-Version: 2.13.1
+Platform-Type: IU
+Platform-Version: 2025.2.6.1
+Platform-Build: 252.28539.33
+Kotlin-Available: true
+Kotlin-Stdlib-Bundled: false
+Kotlin-Version: 2.3.20

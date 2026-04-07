@@ -1,0 +1,21 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+  <idea-version since-build="252" />
+  <change-notes><![CDATA[<h3>Changed</h3>
+
+<ul><li>Upgrade Gradle Wrapper to <code>9.4.1</code></li><li>Set empty <code>versionPrefix</code> for changelog in Gradle build file.</li><li>Update <code>platformVersion</code> to <code>2025.2.6.1</code></li><li>Dependencies - upgrade <code>org.jetbrains.intellij.platform</code> to <code>2.13.1</code></li><li>Dependencies - upgrade <code>org.jetbrains.kotlin.jvm</code> to <code>2.3.20</code></li><li>Dependencies - upgrade <code>org.jetbrains.qodana</code> to <code>2025.3.2</code></li><li>Dependencies - upgrade <code>org.jetbrains.kotlinx.kover</code> to <code>0.9.7</code></li><li>Dependencies (GitHub Actions) - upgrade <code>actions/checkout</code> to <code>v6</code></li><li>Dependencies (GitHub Actions) - upgrade <code>actions/upload-artifact</code> to <code>v6</code></li><li>GitHub Actions: Setup Java and Gradle actions for the <code>releaseDraft</code> build step</li></ul>]]></change-notes>
+  <description><![CDATA[<p><strong>IntelliJ Platform Plugin Template</strong> is a repository that provides a pure template to make it easier to create a new plugin project (check the <a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template">Creating a repository from a template</a> article).</p>
+
+<p>The main goal of this template is to speed up the setup phase of plugin development for both new and experienced developers by preconfiguring the project scaffold and CI, linking to the proper documentation pages, and keeping everything organized.</p>]]></description>
+  <version>2.4.1</version>
+  <id>org.jetbrains.plugins.template</id>
+  <name>IntelliJ Platform Plugin Template</name>
+  <vendor>JetBrains</vendor>
+  <depends>com.intellij.modules.platform</depends>
+  <resource-bundle>messages.MyBundle</resource-bundle>
+  <extensions defaultExtensionNs="com.intellij">
+    <toolWindow factoryClass="org.jetbrains.plugins.template.toolWindow.MyToolWindowFactory" id="Claude Code" anchor="right" />
+    <postStartupActivity implementation="org.jetbrains.plugins.template.startup.MyProjectActivity" />
+    <projectService serviceImplementation="org.jetbrains.plugins.template.services.ClaudeProcessManager" />
+  </extensions>
+</idea-plugin>
